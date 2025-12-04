@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head>
+  <meta charset="utf-8"><title>Book a Session</title>
+  <link rel="stylesheet" href="styles.css">
+</head><body>
+  <div class="container">
+    <h1>Book a Session</h1>
+    <div style="display:grid;grid-template-columns:1fr 320px;gap:20px">
+      <div>
+        <label>Service</label>
+        <select id="serviceSelect"></select>
+
+        <label>Therapist</label>
+        <select id="therapistSelect"></select>
+
+        <label>Date</label>
+        <input type="date" id="dateInput">
+
+        <button id="checkSlots" class="btn btn-primary" style="margin-top:10px">Check Available Slots</button>
+
+        <div id="slots" style="margin-top:12px"></div>
+
+      </div>
+      <aside class="card">
+        <h3>Summary</h3>
+        <div id="summary">Select service, therapist, and slot</div>
+        <button id="confirmBooking" class="btn btn-primary" style="margin-top:12px">Confirm Booking</button>
+      </aside>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body></html>

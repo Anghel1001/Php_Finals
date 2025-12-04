@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Wellness Center — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header style="padding:20px;background:white;box-shadow:0 2px 8px rgba(0,0,0,0.04)">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+      <div style="font-weight:700;color:var(--primary);font-size:1.2rem">CalmWell</div>
+      <nav>
+        <a href="index.html">Home</a> |
+        <a href="services.html">Services</a> |
+        <a href="booking.html">Book</a> |
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:40px">
+    <section class="hero">
+      <div>
+        <h1>Your Wellness Journey Starts Here</h1>
+        <p>Slow down, breathe, and choose a session tailored to your calm.</p>
+        <div style="margin-top:16px">
+          <a class="btn btn-primary" href="services.html">Book Now</a>
+          <a class="btn btn-secondary" href="services.html">View Services</a>
+        </div>
+      </div>
+      <img src="assets/hero-placeholder.png" alt="calm" style="max-width:280px;border-radius:12px;opacity:0.95">
+    </section>
+
+    <section style="margin-top:36px">
+      <h2>Popular Services</h2>
+      <div id="service-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:12px">
+        <!-- Service cards populated by scripts.js -->
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
